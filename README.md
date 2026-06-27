@@ -1,0 +1,2 @@
+# .github
+Star Operating System
